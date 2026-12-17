@@ -1,159 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sabor Elegante - Restaurante gourmet com ambiente sofisticado, reservas online e cardápio especial.">
-  <title>Sabor Elegante - Restaurante Gourmet</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151914">
+  <meta name="description" content="Sabor Elegante: uma experiência à mesa feita para ser lembrada. Conheça o cardápio e solicite sua reserva.">
+  <title>Sabor Elegante | O extraordinário está à mesa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css"><script src="assets/js/main.js" defer></script>
 </head>
-<body>
-  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
-    <div class="container">
-      <a class="navbar-brand fw-bold" href="index.html"><i class="fas fa-utensils me-2"></i>Sabor Elegante</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Abrir menu">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" data-nav href="index.html">Início</a></li>
-          <li class="nav-item"><a class="nav-link" data-nav href="sobre.html">Sobre</a></li>
-          <li class="nav-item"><a class="nav-link" data-nav href="cardapio.html">Cardápio</a></li>
-          <li class="nav-item"><a class="nav-link" data-nav href="reservas.html">Reservas</a></li>
-          <li class="nav-item"><a class="nav-link" data-nav href="contato.html">Contato</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <header class="hero" style="--hero-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80');">
-    <div class="container text-center hero-content">
-      <span class="eyebrow"><i class="fas fa-star"></i> Gastronomia refinada desde 2010</span>
-      <h1 class="my-4">Sabor Elegante</h1>
-      <p class="mb-4">Experiência gastronômica única, ambiente acolhedor e pratos criados para transformar cada ocasião em memória.</p>
-      <div class="d-flex flex-wrap gap-3 justify-content-center">
-        <a href="reservas.html" class="btn btn-elegant btn-lg">Fazer Reserva</a>
-        <a href="cardapio.html" class="btn btn-outline-light btn-lg rounded-pill px-4">Ver Cardápio</a>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <section class="section-padding">
-      <div class="container">
-        <div class="section-title">
-          <span>Especialidades</span>
-          <h2>Pratos da Casa</h2>
+<body data-page="home">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div id="site-header"><header class="site-header" id="header"><div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Sabor Elegante - início"><span class="brand-mark">se</span><span>Sabor<br>Elegante<small>Gastronomia & encontros</small></span></a>
+    <nav class="nav-links" id="nav-links" aria-label="Navegação principal"><a href="index.html" aria-current="page">Início</a><a href="sobre.html">Nossa essência</a><a href="cardapio.html">Cardápio</a><a href="reservas.html">Reservas</a><a href="contato.html">Contato</a></nav>
+    <div class="header-actions"><a class="header-cart" id="header-cart" href="cardapio.html#pedido" aria-label="Ver meu pedido">MEU PEDIDO <span id="header-count">0</span></a><a href="reservas.html" class="header-reserve">Reservar mesa <span aria-hidden="true">↗</span></a><button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="nav-links" aria-expanded="false">☰</button></div>
+  </div></header></div>
+  <main id="conteudo">
+    <section class="hero hero-home">
+      <div class="hero-photo" aria-hidden="true"></div><div class="hero-grain" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <span class="eyebrow light"><span class="eyebrow-line"></span> UMA EXPERIÊNCIA PARA SENTIR</span>
+          <h1>O extraordinário<br>está <em>à mesa.</em></h1>
+          <p>Mais do que sabores: encontros, histórias e momentos que ficam. Descubra um novo jeito de celebrar a gastronomia.</p>
+          <div class="hero-actions"><a class="button button-lime" href="reservas.html">Reservar uma mesa <span aria-hidden="true">↗</span></a><a class="text-link light-link" href="cardapio.html">Explorar o cardápio <span aria-hidden="true">↗</span></a></div>
         </div>
-        <div class="row g-4">
-          <div class="col-md-4">
-            <article class="card elegant-card h-100">
-              <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=900&q=80" class="card-img-top card-img-fixed" alt="Risotto de Cogumelos">
-              <div class="card-body p-4">
-                <h3 class="h4">Risotto de Cogumelos</h3>
-                <p class="text-muted">Risotto cremoso com cogumelos selvagens, parmesão e toque de trufa negra.</p>
-                <p class="price mb-0">R$ 78,90</p>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="card elegant-card h-100">
-              <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=900&q=80" class="card-img-top card-img-fixed" alt="Filé Mignon ao Molho de Vinho">
-              <div class="card-body p-4">
-                <h3 class="h4">Filé Mignon ao Vinho</h3>
-                <p class="text-muted">Corte alto, molho reduzido de vinho, purê de batatas e legumes grelhados.</p>
-                <p class="price mb-0">R$ 96,50</p>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="card elegant-card h-100">
-              <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80" class="card-img-top card-img-fixed" alt="Sobremesa do Chef">
-              <div class="card-body p-4">
-                <h3 class="h4">Sobremesa do Chef</h3>
-                <p class="text-muted">Mousse de chocolate belga com calda de frutas vermelhas e finalização artesanal.</p>
-                <p class="price mb-0">R$ 32,90</p>
-              </div>
-            </article>
-          </div>
+        <div class="hero-bottom"><span>GASTRONOMIA · EXPERIÊNCIA · ENCONTROS</span><span class="scroll-cue">ROLE PARA DESCOBRIR <span aria-hidden="true">↓</span></span><span>01 / 04</span></div>
+      </div>
+    </section>
+
+    <section class="intro section-pad">
+      <div class="container intro-grid">
+        <div class="section-marker reveal"><span class="marker-circle">✳</span><span>01 — NOSSA ESSÊNCIA</span></div>
+        <div class="reveal"><h2 class="statement">Alguns momentos<br>merecem ser <em>saboreados.</em></h2><div class="intro-bottom"><p>Acreditamos que a melhor experiência acontece quando comida, companhia e atmosfera se encontram. Por isso, cada detalhe convida você a ficar um pouco mais.</p><a class="round-link" href="sobre.html" aria-label="Conheça nossa história">↗</a></div></div>
+      </div>
+    </section>
+
+    <section class="split-feature dark-section">
+      <div class="feature-image reveal" role="img" aria-label="Prato de gastronomia contemporânea servido à mesa" style="--image: url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1400&q=85')"><span class="feature-index">A ARTE DE RECEBER · 02</span></div>
+      <div class="feature-content reveal"><span class="eyebrow light">O SABOR TEM HISTÓRIA</span><h2>Da primeira<br>impressão ao<br><em>último detalhe.</em></h2><p>Uma cozinha feita de escolhas cuidadosas, ingredientes que inspiram e pratos que contam uma história diferente a cada visita.</p><a class="button button-outline" href="cardapio.html">Descobrir o cardápio <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="menu-preview section-pad">
+      <div class="container">
+        <div class="section-heading reveal"><div><span class="eyebrow">02 — ASSINATURAS DA CASA</span><h2>Feitos para <em>surpreender.</em></h2></div><a class="text-link" href="cardapio.html">Ver cardápio completo <span aria-hidden="true">↗</span></a></div>
+        <div class="preview-grid">
+          <a class="preview-card tilt-card reveal" href="cardapio.html"><div class="preview-image"><img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=1000&q=85" alt="Risotto de cogumelos" loading="lazy"></div><div class="preview-meta"><span>01 / PRINCIPAIS</span><span>↗</span></div><h3>Risotto de cogumelos</h3><p>Conforto e sofisticação em cada garfada.</p></a>
+          <a class="preview-card tilt-card reveal" href="cardapio.html"><div class="preview-image"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85" alt="Prato principal da casa" loading="lazy"></div><div class="preview-meta"><span>02 / PRINCIPAIS</span><span>↗</span></div><h3>Filé ao vinho</h3><p>Uma combinação que nunca sai de cena.</p></a>
+          <a class="preview-card tilt-card reveal" href="cardapio.html"><div class="preview-image"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1000&q=85" alt="Sobremesa de chocolate" loading="lazy"></div><div class="preview-meta"><span>03 / SOBREMESAS</span><span>↗</span></div><h3>Mousse de chocolate</h3><p>O final perfeito para continuar a conversa.</p></a>
         </div>
       </div>
     </section>
 
-    <section class="section-padding bg-sand">
-      <div class="container">
-        <div class="row align-items-center g-5">
-          <div class="col-lg-6">
-            <div class="section-title text-lg-start mb-4">
-              <span>Conheça</span>
-              <h2>Tradição com toque contemporâneo</h2>
-            </div>
-            <p class="lead">Fundado em 2010, o Sabor Elegante nasceu para unir técnica, ingredientes selecionados e atendimento próximo.</p>
-            <p class="text-muted">Nosso salão foi pensado para jantares românticos, celebrações familiares, encontros corporativos e momentos especiais que merecem cuidado nos detalhes.</p>
-            <button class="btn btn-elegant" data-toggle-about>Mostrar Mais</button>
-          </div>
-          <div class="col-lg-6">
-            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80" class="img-fluid rounded-4 shadow" alt="Interior do restaurante Sabor Elegante">
-          </div>
-        </div>
-        <div class="row g-4 mt-4" data-about-content hidden>
-          <div class="col-md-4"><div class="info-card p-4 h-100"><h3 class="h5">Ingredientes</h3><p class="mb-0 text-muted">Selecionamos fornecedores de qualidade para garantir frescor, sabor e consistência.</p></div></div>
-          <div class="col-md-4"><div class="info-card p-4 h-100"><h3 class="h5">Ambiente</h3><p class="mb-0 text-muted">Iluminação quente, mesas confortáveis e atmosfera elegante sem perder o acolhimento.</p></div></div>
-          <div class="col-md-4"><div class="info-card p-4 h-100"><h3 class="h5">Atendimento</h3><p class="mb-0 text-muted">Equipe treinada para sugerir harmonizações, orientar pedidos e cuidar de cada detalhe.</p></div></div>
-        </div>
-      </div>
-    </section>
+    <section class="quote-section"><div class="container quote-inner reveal"><span class="eyebrow light">03 — VIVA O MOMENTO</span><div class="quote-mark">“</div><h2>Às vezes, tudo o que a gente precisa é de uma boa mesa e tempo para estar junto.</h2><span class="quote-decoration">SABOR ELEGANTE <span>✳</span> BONS ENCONTROS</span></div></section>
 
-    <section class="section-padding">
-      <div class="container">
-        <div class="section-title">
-          <span>Depoimentos</span>
-          <h2>O que dizem nossos clientes</h2>
-        </div>
-        <div id="depoimentosCarousel" class="carousel slide" data-bs-ride="carousel">
-          <div class="carousel-inner elegant-card p-4 p-md-5">
-            <div class="carousel-item active text-center">
-              <i class="fas fa-quote-left fa-2x text-muted mb-3"></i>
-              <p class="fs-4 fst-italic">Melhor experiência gastronômica da minha vida. O risotto é divino e o atendimento impecável.</p>
-              <strong>- Maria Silva</strong>
-            </div>
-            <div class="carousel-item text-center">
-              <i class="fas fa-quote-left fa-2x text-muted mb-3"></i>
-              <p class="fs-4 fst-italic">Ambiente sofisticado e comida excepcional. Perfeito para ocasiões especiais.</p>
-              <strong>- João Santos</strong>
-            </div>
-            <div class="carousel-item text-center">
-              <i class="fas fa-quote-left fa-2x text-muted mb-3"></i>
-              <p class="fs-4 fst-italic">Cada prato é uma obra de arte. A sobremesa do chef é simplesmente inesquecível.</p>
-              <strong>- Ana Costa</strong>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    <section class="reservation-banner"><div class="reservation-image" aria-hidden="true"></div><div class="container reservation-content reveal"><span class="eyebrow light">04 — SUA PRÓXIMA HISTÓRIA</span><h2>Tem sempre um lugar<br><em>para você.</em></h2><p>Escolha a ocasião. Nós cuidamos dos detalhes.</p><a class="button button-lime" href="reservas.html">Solicitar reserva <span aria-hidden="true">↗</span></a></div></section>
   </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="row g-4">
-        <div class="col-md-4"><h5>Sabor Elegante</h5><p>Oferecendo uma experiência gastronômica única desde 2010.</p></div>
-        <div class="col-md-4"><h5>Funcionamento</h5><p>Segunda a Quinta: 18h - 22h</p><p>Sexta e Sábado: 18h - 23h</p><p>Domingo: 18h - 21h</p></div>
-        <div class="col-md-4"><h5>Contato</h5><p><i class="fas fa-map-marker-alt me-2"></i>Rua Gourmet, 123 - São Paulo</p><p><i class="fas fa-phone me-2"></i>(11) 3456-7890</p><p><i class="fas fa-envelope me-2"></i>contato@saborelegante.com</p></div>
-      </div>
-      <hr>
-      <div class="d-flex flex-column flex-md-row justify-content-between gap-3">
-        <p class="mb-0">&copy; 2026 Sabor Elegante. Todos os direitos reservados.</p>
-        <div><a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a><a href="#" class="me-3"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-tripadvisor"></i></a></div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/main.js"></script>
+  <div id="site-footer"></div>
 </body>
 </html>
